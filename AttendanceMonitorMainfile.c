@@ -70,7 +70,7 @@ void viewday(int day){
     printf("\nPresent:");
     for(i=0;i<5;i++){
         if(classroom[day][i]==1){
-            printf("%d",i+101);              
+            printf("\n%d",i+101);              
             flag=1;
         }
     }
@@ -79,7 +79,7 @@ void viewday(int day){
     printf("\nAbsent:");
     for(i=0;i<5;i++){
         if(classroom[day][i]==0){
-            printf("%d",i+101);
+            printf("\n%d",i+101);
             flag=1;
         }
     }
